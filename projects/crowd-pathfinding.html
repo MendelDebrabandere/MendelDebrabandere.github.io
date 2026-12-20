@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crowd Pathfinding · Mendel Debrabandere</title>
+<meta name="description" content="Thousands of agents share one goal, split over the routes and re-route live when walls change.">
+<meta property="og:title" content="Crowd Pathfinding · Mendel Debrabandere">
+<meta property="og:description" content="Thousands of agents share one goal, split over the routes and re-route live when walls change.">
+<meta property="og:image" content="https://mendeldebrabandere.github.io/assets/img/crowd-heatmap.webp">
+<meta name="theme-color" content="#111316">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="bar">
+  <span class="path"><a href="../">mendel.debrabandere</a> / <a href="../">portfolio</a> / <b>crowd-pathfinding</b></span>
+  <nav>
+    <a href="../#projects">Projects</a>
+    <a href="../#experience">Experience</a>
+    <a href="../#about">About</a>
+    <a href="../images/Resume.pdf">CV.pdf</a>
+    <a href="https://github.com/MendelDebrabandere">GitHub</a>
+  </nav>
+</header>
+<div class="wrap">
+  <aside class="side">
+    <div class="panel">
+      <div class="me">
+        <img src="../assets/img/pfp.webp" alt="Mendel Debrabandere">
+        <div><b>Mendel Debrabandere</b><span>Bruges, Belgium</span></div>
+      </div>
+      <div class="links">
+        <a href="https://github.com/MendelDebrabandere">GitHub</a>
+        <a href="https://www.linkedin.com/in/mendel-debrabandere-b03214286/">LinkedIn</a>
+        <a href="mailto:mendel.debrabandere@hotmail.com">Email</a>
+        <a href="../images/Resume.pdf">CV.pdf</a>
+      </div>
+    </div>
+    <nav class="panel" aria-label="Projects">
+      <div class="ph">Outliner <span>6</span></div>
+      <ul class="out">
+      <li><a href="../projects/crowd-pathfinding.html" class="on">Crowd Pathfinding <small>C++</small></a></li>
+      <li><a href="../projects/arche.html">Arche <small>C++</small></a></li>
+      <li><a href="../projects/portal-remake.html">Portal remake <small>DX11</small></a></li>
+      <li><a href="../projects/dreambots.html">DreamBOTS <small>UE5</small></a></li>
+      <li><a href="../projects/neanderbrawlers.html">NeanderBrawlers <small>UE5</small></a></li>
+      <li><a href="../projects/software-raytracer.html">Software ray tracer <small>C++</small></a></li>
+      </ul>
+    </nav>
+    <div class="panel">
+      <div class="ph">Skills</div>
+      <ul class="out">
+        <li><span>C++ <small>main</small></span></li>
+        <li><span>Unreal Engine 5 <small>C++</small></span></li>
+        <li><span>Graphics <small>DX11, ray tracing</small></span></li>
+        <li><span>Algorithms <small>nav, AI</small></span></li>
+        <li><span>C · Java · Python · Bash</span></li>
+        <li><span>Git · Perforce · CMake</span></li>
+      </ul>
+    </div>
+  </aside>
+  <main class="main">
+    <section class="panel">
+      <div class="ph">Viewport <span>Crowd Pathfinding</span></div>
+      <div class="hero-media"><video src="../assets/media/crowd-hero.mp4" poster="../assets/img/crowd-hero-poster.webp" autoplay muted loop playsinline aria-label="3,000 agents walking to a goal, re-routing as it moves"></video></div>
+    </section>
+
+    <div class="split">
+      <section class="panel">
+        <div class="ph">Overview</div>
+        <div class="pb prose">
+        <h1 style="font-size:34px;line-height:1.1;margin-bottom:14px">Crowd Pathfinding</h1>
+        <p>Flow-field pathfinding for large crowds, written in modern C++ with no engine underneath. Instead of running A* for every agent, the algorithm answers once, for every cell, which way the goal is. Every agent then just reads the arrow under its feet, so ten agents or ten thousand cost the same to plan for.</p>
+        <p>It started as my research topic for the Gameplay Programming course at DAE and has since been rebuilt from scratch as a standalone project, following Elijah Emerson&#x27;s chapter in Game AI Pro (the technique behind the crowds in Supreme Commander 2).</p>
+        <p><b>A live browser version is coming to this page.</b></p>
+        <h2>What I built</h2>
+        <ul class="bul">
+          <li>World split into 10×10-cell sectors, joined by portals wherever two sectors share an open border</li>
+          <li>A portal graph with in-sector walking distances, searched with A* and a backwards Dijkstra from the goal</li>
+          <li>Heat field built with the fast marching method, so agents walk straight lines instead of 45° zigzags</li>
+          <li>Flow field built only inside the sectors on an active route</li>
+          <li>Congestion handling: agents queue at narrow openings and spread over alternative routes</li>
+          <li>Live editing: draw and erase walls, move the goal, and the crowd re-routes</li>
+        </ul>
+        </div>
+      </section>
+      <aside class="panel">
+        <div class="ph">Details</div>
+        <div class="pb" style="display:flex;flex-direction:column;gap:18px">
+          <dl class="prop"><dt>Type</dt><dd>Personal project</dd><dt>Tech</dt><dd>C++20, CMake, raylib</dd><dt>Scale</dt><dd>3,000+ agents, real time</dd><dt>Origin</dt><dd>DAE Gameplay Programming research</dd></dl>
+          <div class="btns" style="flex-direction:column">
+          <a class="btn p" href="https://github.com/MendelDebrabandere/CrowdPathfinding">Source and full write-up on GitHub</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="panel">
+      <div class="ph">Gallery <span>5</span></div>
+      <div class="gallery">
+        <figure><img src="../assets/img/crowd-sectors.webp" alt="The demo map and its 10×10 sector grid" loading="lazy"><figcaption>The demo map and its 10×10 sector grid</figcaption></figure>
+        <figure><img src="../assets/img/crowd-portals.webp" alt="Windows on sector borders, each with a portal at its centre" loading="lazy"><figcaption>Windows on sector borders, each with a portal at its centre</figcaption></figure>
+        <figure><img src="../assets/img/crowd-portal-graph.webp" alt="The portal graph and one agent&#x27;s route through it" loading="lazy"><figcaption>The portal graph and one agent&#x27;s route through it</figcaption></figure>
+        <figure><img src="../assets/img/crowd-heatmap.webp" alt="Heat map view: distance to the goal" loading="lazy"><figcaption>Heat map view: distance to the goal</figcaption></figure>
+        <figure><img src="../assets/img/crowd-bottleneck.webp" alt="3,000 agents spreading over two openings" loading="lazy"><figcaption>3,000 agents spreading over two openings</figcaption></figure>
+      </div>
+    </section>
+
+  </main>
+</div>
+<footer>© 2026 Mendel Debrabandere · Built by hand, hosted on GitHub Pages</footer>
+<script>
+  // Respect reduced motion: stop autoplaying clips.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches)
+    document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+</script>
+</body>
+</html>

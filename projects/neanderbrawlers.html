@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeanderBrawlers · Mendel Debrabandere</title>
+<meta name="description" content="A UE 5.1 party brawler. As one of two programmers I wrote most of the game outside the player.">
+<meta property="og:title" content="NeanderBrawlers · Mendel Debrabandere">
+<meta property="og:description" content="A UE 5.1 party brawler. As one of two programmers I wrote most of the game outside the player.">
+<meta property="og:image" content="https://mendeldebrabandere.github.io/assets/img/crowd-heatmap.webp">
+<meta name="theme-color" content="#111316">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="bar">
+  <span class="path"><a href="../">mendel.debrabandere</a> / <a href="../">portfolio</a> / <b>neanderbrawlers</b></span>
+  <nav>
+    <a href="../#projects">Projects</a>
+    <a href="../#experience">Experience</a>
+    <a href="../#about">About</a>
+    <a href="../images/Resume.pdf">CV.pdf</a>
+    <a href="https://github.com/MendelDebrabandere">GitHub</a>
+  </nav>
+</header>
+<div class="wrap">
+  <aside class="side">
+    <div class="panel">
+      <div class="me">
+        <img src="../assets/img/pfp.webp" alt="Mendel Debrabandere">
+        <div><b>Mendel Debrabandere</b><span>Bruges, Belgium</span></div>
+      </div>
+      <div class="links">
+        <a href="https://github.com/MendelDebrabandere">GitHub</a>
+        <a href="https://www.linkedin.com/in/mendel-debrabandere-b03214286/">LinkedIn</a>
+        <a href="mailto:mendel.debrabandere@hotmail.com">Email</a>
+        <a href="../images/Resume.pdf">CV.pdf</a>
+      </div>
+    </div>
+    <nav class="panel" aria-label="Projects">
+      <div class="ph">Outliner <span>6</span></div>
+      <ul class="out">
+      <li><a href="../projects/crowd-pathfinding.html">Crowd Pathfinding <small>C++</small></a></li>
+      <li><a href="../projects/arche.html">Arche <small>C++</small></a></li>
+      <li><a href="../projects/portal-remake.html">Portal remake <small>DX11</small></a></li>
+      <li><a href="../projects/dreambots.html">DreamBOTS <small>UE5</small></a></li>
+      <li><a href="../projects/neanderbrawlers.html" class="on">NeanderBrawlers <small>UE5</small></a></li>
+      <li><a href="../projects/software-raytracer.html">Software ray tracer <small>C++</small></a></li>
+      </ul>
+    </nav>
+    <div class="panel">
+      <div class="ph">Skills</div>
+      <ul class="out">
+        <li><span>C++ <small>main</small></span></li>
+        <li><span>Unreal Engine 5 <small>C++</small></span></li>
+        <li><span>Graphics <small>DX11, ray tracing</small></span></li>
+        <li><span>Algorithms <small>nav, AI</small></span></li>
+        <li><span>C · Java · Python · Bash</span></li>
+        <li><span>Git · Perforce · CMake</span></li>
+      </ul>
+    </div>
+  </aside>
+  <main class="main">
+    <section class="panel">
+      <div class="ph">Viewport <span>NeanderBrawlers</span></div>
+      <div class="hero-media"><img src="../assets/img/neanderbrawlers.webp" alt="NeanderBrawlers key art"></div>
+    </section>
+
+    <div class="split">
+      <section class="panel">
+        <div class="ph">Overview</div>
+        <div class="pb prose">
+        <h1 style="font-size:34px;line-height:1.1;margin-bottom:14px">NeanderBrawlers</h1>
+        <p>A group project at DAE with two programmers and three artists, prototyped, designed and developed in 12 weeks within a single course. All gameplay logic is C++, developed in Perforce.</p>
+        <h2>What I built</h2>
+        <ul class="bul">
+          <li>The chickens</li>
+          <li>The boss</li>
+          <li>The boulders</li>
+          <li>The items</li>
+          <li>The player spawn system</li>
+          <li>The UI and the menu</li>
+        </ul>
+        </div>
+      </section>
+      <aside class="panel">
+        <div class="ph">Details</div>
+        <div class="pb" style="display:flex;flex-direction:column;gap:18px">
+          <dl class="prop"><dt>Type</dt><dd>DAE group project</dd><dt>Engine</dt><dd>Unreal Engine 5.1, C++</dd><dt>Team</dt><dd>5 (2 programmers)</dd><dt>Time</dt><dd>12 weeks</dd></dl>
+          <div class="btns" style="flex-direction:column">
+          <a class="btn p" href="https://www.youtube.com/watch?v=QC3k0orJppE">Trailer</a>
+          <a class="btn" href="https://eric-schmitz.itch.io/neanderbrawlers">Play on itch.io</a>
+          <a class="btn" href="https://github.com/MendelDebrabandere/NeanderBrawlers">Repository</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+  </main>
+</div>
+<footer>© 2026 Mendel Debrabandere · Built by hand, hosted on GitHub Pages</footer>
+<script>
+  // Respect reduced motion: stop autoplaying clips.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches)
+    document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+</script>
+</body>
+</html>

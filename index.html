@@ -1,240 +1,219 @@
-<!DOCTYPE HTML>
-<!--
-	Phantom by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
+<!DOCTYPE html>
 <html lang="en">
-	<head>
-		<title>Mendel's Portfolio</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
-		<!-- Wrapper -->
-			<div id="wrapper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mendel Debrabandere · Engine &amp; gameplay programmer</title>
+<meta name="description" content="C++ and Unreal Engine programmer. Gameplay systems, navigation and map generation at GoldKnights; engines, graphics and crowd pathfinding in my own projects.">
+<meta property="og:title" content="Mendel Debrabandere · Engine &amp; gameplay programmer">
+<meta property="og:description" content="C++ and Unreal Engine programmer. Gameplay systems, navigation and map generation at GoldKnights; engines, graphics and crowd pathfinding in my own projects.">
+<meta property="og:image" content="https://mendeldebrabandere.github.io/assets/img/crowd-heatmap.webp">
+<meta name="theme-color" content="#111316">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="bar">
+  <span class="path"><a href="./">mendel.debrabandere</a> / <b>portfolio</b></span>
+  <nav>
+    <a href="./#projects">Projects</a>
+    <a href="./#experience">Experience</a>
+    <a href="./#about">About</a>
+    <a href="images/Resume.pdf">CV.pdf</a>
+    <a href="https://github.com/MendelDebrabandere">GitHub</a>
+  </nav>
+</header>
+<div class="wrap">
+  <aside class="side">
+    <div class="panel">
+      <div class="me">
+        <img src="assets/img/pfp.webp" alt="Mendel Debrabandere">
+        <div><b>Mendel Debrabandere</b><span>Bruges, Belgium</span></div>
+      </div>
+      <div class="links">
+        <a href="https://github.com/MendelDebrabandere">GitHub</a>
+        <a href="https://www.linkedin.com/in/mendel-debrabandere-b03214286/">LinkedIn</a>
+        <a href="mailto:mendel.debrabandere@hotmail.com">Email</a>
+        <a href="images/Resume.pdf">CV.pdf</a>
+      </div>
+    </div>
+    <nav class="panel" aria-label="Projects">
+      <div class="ph">Outliner <span>6</span></div>
+      <ul class="out">
+      <li><a href="projects/crowd-pathfinding.html">Crowd Pathfinding <small>C++</small></a></li>
+      <li><a href="projects/arche.html">Arche <small>C++</small></a></li>
+      <li><a href="projects/portal-remake.html">Portal remake <small>DX11</small></a></li>
+      <li><a href="projects/dreambots.html">DreamBOTS <small>UE5</small></a></li>
+      <li><a href="projects/neanderbrawlers.html">NeanderBrawlers <small>UE5</small></a></li>
+      <li><a href="projects/software-raytracer.html">Software ray tracer <small>C++</small></a></li>
+      </ul>
+    </nav>
+    <div class="panel">
+      <div class="ph">Skills</div>
+      <ul class="out">
+        <li><span>C++ <small>main</small></span></li>
+        <li><span>Unreal Engine 5 <small>C++</small></span></li>
+        <li><span>Graphics <small>DX11, ray tracing</small></span></li>
+        <li><span>Algorithms <small>nav, AI</small></span></li>
+        <li><span>C · Java · Python · Bash</span></li>
+        <li><span>Git · Perforce · CMake</span></li>
+      </ul>
+    </div>
+  </aside>
+  <main class="main">
+    <section class="panel" aria-label="Introduction">
+      <div class="ph">Viewport <span>Crowd Pathfinding · live capture</span></div>
+      <div class="vp">
+        <div class="stats">agents&nbsp; 3000<br>goal&nbsp;&nbsp;&nbsp; moving<br>mode&nbsp;&nbsp; flow field</div>
+        <div class="txt">
+          <h1>Engine &amp; gameplay programmer.</h1>
+          <p>C++ and Unreal Engine. At GoldKnights in Prague I built building systems, navigation and map generation; in my own projects I work on engines, graphics and crowd pathfinding. Now studying Computer Science at Ghent University.</p>
+          <div class="btns">
+            <a class="btn p" href="#projects">View projects</a>
+            <a class="btn" href="images/Resume.pdf">Download CV</a>
+            <a class="btn" href="mailto:mendel.debrabandere@hotmail.com">Contact</a>
+          </div>
+        </div>
+        <a class="media" href="projects/crowd-pathfinding.html" aria-label="Open Crowd Pathfinding">
+          <video src="assets/media/crowd-hero.mp4" poster="assets/img/crowd-hero-poster.webp" autoplay muted loop playsinline></video>
+        </a>
+      </div>
+    </section>
 
-				<!-- Header -->
-					<header id="header">
-						<div class="inner">
-								<nav>
-									<ul>
-										<li><a href="#menu">Menu</a></li>
-									</ul>
-								</nav>
+    <section id="projects" class="main" aria-label="Featured projects">
+    <h2 class="label">Featured projects</h2>
+    <div class="grid">
+      <a class="panel card" href="projects/crowd-pathfinding.html">
+        <div class="ph">Details <span>01</span></div>
+        <div class="insp">
+          <div class="thumb"><img src="assets/img/crowd-hero-poster.webp" alt="" loading="lazy"></div>
+          <div class="b">
+            <h3>Crowd Pathfinding</h3>
+            <dl class="prop"><dt>Type</dt><dd>Personal project</dd><dt>Tech</dt><dd>C++20, CMake, raylib</dd><dt>Scale</dt><dd>3,000+ agents, real time</dd></dl>
+            <p>Thousands of agents share one goal, split over the routes and re-route live when walls change.</p>
+            <span class="open">Open project →</span>
+          </div>
+        </div>
+      </a>
+      <a class="panel card pix" href="projects/arche.html">
+        <div class="ph">Details <span>02</span></div>
+        <div class="insp">
+          <div class="thumb"><img src="assets/img/bubblebobble.webp" alt="" loading="lazy"></div>
+          <div class="b">
+            <h3>Arche</h3>
+            <dl class="prop"><dt>Type</dt><dd>Personal engine</dd><dt>Tech</dt><dd>C++</dd><dt>Started</dt><dd>DAE Programming 4 (Minigin)</dd></dl>
+            <p>My own C++ game engine, grown out of a course engine. First game on it: a Bubble Bobble remake.</p>
+            <span class="open">Open project →</span>
+          </div>
+        </div>
+      </a>
+      <a class="panel card" href="projects/portal-remake.html">
+        <div class="ph">Details <span>03</span></div>
+        <div class="insp">
+          <div class="thumb"><img src="assets/img/portal.webp" alt="" loading="lazy"></div>
+          <div class="b">
+            <h3>Portal remake</h3>
+            <dl class="prop"><dt>Type</dt><dd>Course project, solo</dd><dt>Tech</dt><dd>C++, DirectX 11</dd><dt>Engine</dt><dd>DAE Overlord framework</dd></dl>
+            <p>The portal mechanic rebuilt from scratch: rendering through portals, physics and the maths behind it. Plus a deferred renderer.</p>
+            <span class="open">Open project →</span>
+          </div>
+        </div>
+      </a>
+      <a class="panel card" href="projects/dreambots.html">
+        <div class="ph">Details <span>04</span></div>
+        <div class="insp">
+          <div class="thumb"><img src="assets/img/dreambots.webp" alt="" loading="lazy"></div>
+          <div class="b">
+            <h3>DreamBOTS</h3>
+            <dl class="prop"><dt>Type</dt><dd>DAE group project</dd><dt>Engine</dt><dd>Unreal Engine 5.2, C++</dd><dt>Team</dt><dd>7 (3 programmers)</dd></dl>
+            <p>A UE 5.2 game built with a class of 9-year-olds, putting every one of their dream machines into one world.</p>
+            <span class="open">Open project →</span>
+          </div>
+        </div>
+      </a>
+    </div>
+    </section>
 
-						</div>
-					</header>
+    <section class="main" aria-label="More projects">
+    <h2 class="label">More projects</h2>
+    <div class="grid">
+      <a class="panel card" href="projects/neanderbrawlers.html">
+        <div class="ph">Details <span>05</span></div>
+        <div class="insp">
+          <div class="thumb"><img src="assets/img/neanderbrawlers.webp" alt="" loading="lazy"></div>
+          <div class="b">
+            <h3>NeanderBrawlers</h3>
+            <dl class="prop"><dt>Type</dt><dd>DAE group project</dd><dt>Engine</dt><dd>Unreal Engine 5.1, C++</dd><dt>Team</dt><dd>5 (2 programmers)</dd></dl>
+            <p>A UE 5.1 party brawler. As one of two programmers I wrote most of the game outside the player.</p>
+            <span class="open">Open project →</span>
+          </div>
+        </div>
+      </a>
+      <a class="panel card" href="projects/software-raytracer.html">
+        <div class="ph">Details <span>06</span></div>
+        <div class="insp">
+          <div class="thumb"><img src="assets/img/raytracer.webp" alt="" loading="lazy"></div>
+          <div class="b">
+            <h3>Software ray tracer</h3>
+            <dl class="prop"><dt>Type</dt><dd>Course project, solo</dd><dt>Tech</dt><dd>C++, multithreading</dd><dt>Speed</dt><dd>~82 fps with shadows</dd></dl>
+            <p>A CPU ray tracer in C++, multithreaded from under 10 fps to about 82 fps with shadows on.</p>
+            <span class="open">Open project →</span>
+          </div>
+        </div>
+      </a>
+    </div>
+    </section>
 
-				<!--  Menu -->
-					<nav id="menu">
-						<h2>Menu</h2>
-						<ul>
-							<li><a href="#about-me"> About me</a></li>
-							<li><a href="#main-projects"> Main projects</a></li>
-							<li><a href="#work-experience"> Work experience</a></li>
-							<li><a href="#studies"> Studies</a></li>
-						</ul>
-					</nav>
-				
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
+    <section id="experience" class="panel">
+      <div class="ph">Experience <span>and education</span></div>
+      <ol class="tl">
+        <li>
+          <div class="when">Feb–Jun 2024<br>Jul–Sep 2025<br>Jul–Sep 2026</div>
+          <div>
+            <h3>GoldKnights <span>· Prague · Unreal Engine gameplay programmer</span></h3>
+            <p>A five-month internship during my bachelor, then two summers back with the team. The projects are under NDA; this is what I worked on.</p>
+            <ul>
+              <li>Map generation</li>
+              <li>A building system in the style of Fortnite: placing walls, stations and more</li>
+              <li>A custom navmesh that updates as players build and place things</li>
+              <li>An internal tool that preprocesses buildable items and defines how each one affects the navmesh</li>
+              <li>Gameplay: third-person shooting, abilities, fall damage, footsteps and animation fixes</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">Now</div>
+          <div><h3>Curiosithee <span>· Web developer and IT, part-time</span></h3><p>Building and maintaining the company website and handling IT, next to my studies.</p></div>
+        </li>
+        <li>
+          <div class="when">2024–2027</div>
+          <div><h3>Ghent University <span>· BSc Computer Science</span></h3><p>Algorithms and data structures, software design, computer networking and maths.</p></div>
+        </li>
+        <li>
+          <div class="when">2021–2024</div>
+          <div><h3>Digital Arts and Entertainment <span>· Game Development, Howest Kortrijk</span></h3><p>Three years of game programming: C++, engines, graphics and gameplay, with team projects in Unreal Engine and an internship at GoldKnights.</p></div>
+        </li>
+      </ol>
+    </section>
 
-
-							<!-- ABOUT ME -->
-							<header id="about-me">
-								<h1>Portfolio<br />
-								Mendel Debrabandere<br>
-								</h1>
-
-								<img src="images/pfp.png"
-								width = "250"
-								style ="float:left;padding:25px">
-								<p>
-									Hi, I’m Mendel Debrabandere. I’m currently studying Informatics at Ghent University,
-									after completing a bachelor’s degree in Game Development at Digital Arts and Entertainment in Kortrijk.
-								</p>
-								<p>
-									My main interests are C++, software architecture, game engine systems, computer graphics,
-									algorithms and computer networking.
-								</p>
-
-
-								<p> <br>Email = mendel.debrabandere@hotmail.com <br>
-							
-									<a href="images/Resume.pdf" download>Download resume</a>
-								</p>
-								<ul class="icons">
-									<li><a href="https://github.com/MendelDebrabandere" class="icon brands style2 fa-github"><span class="label">GitHub</span></a></li>
-									<li><a href="https://www.linkedin.com/in/mendel-debrabandere-b03214286/" class="icon brands style2 fa-linkedin"><span class="label">LinkedIn</span></a></li>
-								</ul>
-
-							</header>
-
-
-
-
-
-							<!-- MAIN PROJECTS -->
-							<section id="main-projects">
-								<header>
-									<h1><br><br>Main Projects</h1>
-								</header>
-							</section>
-
-							<section class="tiles">		
-								<article class="style1">
-									<span class="image">
-										<img src="images/DreamBOTS.png" alt="" />
-									</span>
-									<a href="MarkdownFetcher.html
-											?repoUrl=https://raw.githubusercontent.com/MendelDebrabandere/DreamBOTS/main/README.md
-											&title=DreamBOTS"
-											target="_blank">											
-											<h2>DreamBOTS</h2>
-										<div class="content">
-											<p>An UE 5.2 Group Project</p>
-										</div>
-									</a>
-								</article>
-								<article class="style1">
-									<span class="image">
-										<img src="images/Minigin.png" alt="" />
-									</span>
-									<a href="MarkdownFetcher.html
-											?repoUrl=https://raw.githubusercontent.com/MendelDebrabandere/Arche/Minigin-BubbleBobble/README.md
-											&title=Minigin-BubbleBobble"
-											target="_blank">										
-											<h2>Minigin</h2>
-										<div class="content">
-											<p>A 2D game engine in C++</p>
-										</div>
-									</a>
-								</article>
-								<article class="style1">
-									<span class="image">
-										<img src="images/CrowdPathfinding.png" alt="" />
-									</span>
-									<a href="MarkdownFetcher.html
-											?repoUrl=https://raw.githubusercontent.com/MendelDebrabandere/GPP-Exam-research-topic/main/README.md
-											&title=Crowd Pathfinding"
-											target="_blank">
-										<h2>Crowd Pathfinding</h2>
-										<div class="content">
-											<p>A pathfinding algorithm making use of A* and Vector fields</p>
-										</div>
-									</a>
-								</article>
-								<article class="style1">
-									<span class="image">
-										<img src="images/NeanderBrawlers.png" alt="" />
-									</span>
-									<a href="MarkdownFetcher.html
-											?repoUrl=https://raw.githubusercontent.com/MendelDebrabandere/NeanderBrawlers/main/README.md
-											&title=NeanderBrawlers"
-											target="_blank">
-										<h2>NeanderBrawlers</h2>
-										<div class="content">
-											<p>An UE 5.1 group project</p>
-										</div>
-									</a>
-								</article>
-								<article class="style1">
-									<span class="image">
-										<img src="images/PortalExam.png" alt="" />
-									</span>
-									<a href="MarkdownFetcher.html
-											?repoUrl=https://raw.githubusercontent.com/MendelDebrabandere/PortalRemake-DeferredRenderer/main/README.md
-											&title=PortalRemake-DeferredRenderer"
-											target="_blank">											
-											<h2>Portal</h2>
-										<div class="content">
-											<p>A remake of the game Portal</p>
-										</div>
-									</a>
-								</article>
-								<article class="style1">
-									<span class="image">
-										<img src="images/softwareRaytracer.png" alt="" />
-									</span>
-									<a href="MarkdownFetcher.html
-											?repoUrl=https://raw.githubusercontent.com/MendelDebrabandere/SoftwareRayTracer/main/README.md
-											&title=SoftwareRayTracer"
-											target="_blank">
-										<h2>Software Raytracer</h2>
-										<div class="content">
-											<p>A raytracer that fully runs on C++ using multithreading</p>
-										</div>
-									</a>
-								</article>
-							</section>
-
-							<!-- WORK EXPERIENCE -->
-							<section id="work-experience">
-								<header>
-									<h1><br><br>Work experience</h1>
-								</header>
-
-								<header>
-									<h2><a href="https://goldknights.org" target="_blank" rel="noopener noreferrer">GoldKnights</a> | Unreal Engine Gameplay Programmer</h2>
-									
-									<p>
-										<strong>Feb 2024 - Jun 2024 (5 months)</strong><br>
-										Completed a 5-month internship in Prague as part of my game development bachelor.
-									</p>
-									
-									<p>
-										<strong>Jul 2025 - Sep 2025 (3 months)</strong><br>
-										Returned during summer vacation to continue working on gameplay systems.
-									</p>
-
-									<p>
-										<strong>Jul 2026 - Sep 2026 (3 months)</strong><br>
-										Scheduled return for another summer period.
-									</p>
-								</header>
-							</section>
-
-							<!-- STUDIES -->
-							<section id="studies">
-								<header>
-									<h1><br><br>Studies</h1>
-								</header>
-
-								<header>
-									<p>
-										<strong>
-											Game Development at
-											<a href="https://www.digitalartsandentertainment.be/page/31/Game+Development" target="_blank" rel="noopener noreferrer">DAE</a>
-											 (3 years)
-										</strong><br>
-										Sep 2021 - Jun 2024
-									</p>
-
-									<p>
-										<strong>
-											Computer Science at
-											<a href="https://studiegids.ugent.be/2024/bachelor-of-science-in-computer-science/programma/" target="_blank" rel="noopener noreferrer">Ghent University</a>
-											(3 years)
-										</strong><br>
-										Sep 2024 - Jun 2027
-									</p>
-								</header>
-							</section>
-
-						</div>
-					</div>				
-			</div>
-			
-			<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+    <section id="about" class="panel">
+      <div class="ph">About</div>
+      <div class="pb prose">
+        <p>I'm Mendel, a programmer from Belgium who likes the parts of games you don't see: engines, rendering, pathfinding and the systems that make gameplay work. After three years of game development at DAE and three stints at GoldKnights, I'm doing a computer science degree to get deeper into algorithms and software design.</p>
+        <p>Languages: Dutch (native), English (fluent), Japanese (JLPT N4), French (school level).</p>
+        <p>Best way to reach me: <a href="mailto:mendel.debrabandere@hotmail.com">mendel.debrabandere@hotmail.com</a></p>
+      </div>
+    </section>
+  </main>
+</div>
+<footer>© 2026 Mendel Debrabandere · Built by hand, hosted on GitHub Pages</footer>
+<script>
+  // Respect reduced motion: stop autoplaying clips.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches)
+    document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+</script>
+</body>
 </html>

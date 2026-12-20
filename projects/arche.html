@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arche · Mendel Debrabandere</title>
+<meta name="description" content="My own C++ game engine, grown out of a course engine. First game on it: a Bubble Bobble remake.">
+<meta property="og:title" content="Arche · Mendel Debrabandere">
+<meta property="og:description" content="My own C++ game engine, grown out of a course engine. First game on it: a Bubble Bobble remake.">
+<meta property="og:image" content="https://mendeldebrabandere.github.io/assets/img/crowd-heatmap.webp">
+<meta name="theme-color" content="#111316">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="bar">
+  <span class="path"><a href="../">mendel.debrabandere</a> / <a href="../">portfolio</a> / <b>arche</b></span>
+  <nav>
+    <a href="../#projects">Projects</a>
+    <a href="../#experience">Experience</a>
+    <a href="../#about">About</a>
+    <a href="../images/Resume.pdf">CV.pdf</a>
+    <a href="https://github.com/MendelDebrabandere">GitHub</a>
+  </nav>
+</header>
+<div class="wrap">
+  <aside class="side">
+    <div class="panel">
+      <div class="me">
+        <img src="../assets/img/pfp.webp" alt="Mendel Debrabandere">
+        <div><b>Mendel Debrabandere</b><span>Bruges, Belgium</span></div>
+      </div>
+      <div class="links">
+        <a href="https://github.com/MendelDebrabandere">GitHub</a>
+        <a href="https://www.linkedin.com/in/mendel-debrabandere-b03214286/">LinkedIn</a>
+        <a href="mailto:mendel.debrabandere@hotmail.com">Email</a>
+        <a href="../images/Resume.pdf">CV.pdf</a>
+      </div>
+    </div>
+    <nav class="panel" aria-label="Projects">
+      <div class="ph">Outliner <span>6</span></div>
+      <ul class="out">
+      <li><a href="../projects/crowd-pathfinding.html">Crowd Pathfinding <small>C++</small></a></li>
+      <li><a href="../projects/arche.html" class="on">Arche <small>C++</small></a></li>
+      <li><a href="../projects/portal-remake.html">Portal remake <small>DX11</small></a></li>
+      <li><a href="../projects/dreambots.html">DreamBOTS <small>UE5</small></a></li>
+      <li><a href="../projects/neanderbrawlers.html">NeanderBrawlers <small>UE5</small></a></li>
+      <li><a href="../projects/software-raytracer.html">Software ray tracer <small>C++</small></a></li>
+      </ul>
+    </nav>
+    <div class="panel">
+      <div class="ph">Skills</div>
+      <ul class="out">
+        <li><span>C++ <small>main</small></span></li>
+        <li><span>Unreal Engine 5 <small>C++</small></span></li>
+        <li><span>Graphics <small>DX11, ray tracing</small></span></li>
+        <li><span>Algorithms <small>nav, AI</small></span></li>
+        <li><span>C · Java · Python · Bash</span></li>
+        <li><span>Git · Perforce · CMake</span></li>
+      </ul>
+    </div>
+  </aside>
+  <main class="main">
+    <section class="panel">
+      <div class="ph">Viewport <span>Arche</span></div>
+      <div class="hero-media pix"><img src="../assets/img/bubblebobble.webp" alt="Bubble Bobble remake running on the engine"></div>
+    </section>
+
+    <div class="split">
+      <section class="panel">
+        <div class="ph">Overview</div>
+        <div class="pb prose">
+        <h1 style="font-size:34px;line-height:1.1;margin-bottom:14px">Arche</h1>
+        <p>Arche started as Minigin, the small 2D engine I wrote for the Programming 4 course at DAE. It is built as a self-sufficient engine, as if it were made for release, around the patterns from Robert Nystrom&#x27;s Game Programming Patterns.</p>
+        <p>To prove the engine actually works I made a partial remake of Bubble Bobble on it, playable single player, co-op or versus, with controller support. Since then I&#x27;ve kept working on it as Arche, with the long-term goal of an engine that handles both 2D and 3D, and maybe an editor.</p>
+        <h2>What I built</h2>
+        <ul class="bul">
+          <li>Game loop and component-based game objects</li>
+          <li>Command, Observer, State and Event Queue patterns</li>
+          <li>Service Locator and Singleton for engine services</li>
+          <li>Keyboard and controller input</li>
+          <li>Bubble Bobble: single player, co-op and versus modes</li>
+        </ul>
+        </div>
+      </section>
+      <aside class="panel">
+        <div class="ph">Details</div>
+        <div class="pb" style="display:flex;flex-direction:column;gap:18px">
+          <dl class="prop"><dt>Type</dt><dd>Personal engine</dd><dt>Tech</dt><dd>C++</dd><dt>Started</dt><dd>DAE Programming 4 (Minigin)</dd><dt>Status</dt><dd>In development</dd></dl>
+          <div class="btns" style="flex-direction:column">
+          <a class="btn p" href="https://github.com/MendelDebrabandere/Arche">Source on GitHub</a>
+          <a class="btn" href="https://github.com/MendelDebrabandere/Arche/tree/Minigin-BubbleBobble">Bubble Bobble branch</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+  </main>
+</div>
+<footer>© 2026 Mendel Debrabandere · Built by hand, hosted on GitHub Pages</footer>
+<script>
+  // Respect reduced motion: stop autoplaying clips.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches)
+    document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+</script>
+</body>
+</html>

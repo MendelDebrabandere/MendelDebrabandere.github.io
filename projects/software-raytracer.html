@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software ray tracer · Mendel Debrabandere</title>
+<meta name="description" content="A CPU ray tracer in C++, multithreaded from under 10 fps to about 82 fps with shadows on.">
+<meta property="og:title" content="Software ray tracer · Mendel Debrabandere">
+<meta property="og:description" content="A CPU ray tracer in C++, multithreaded from under 10 fps to about 82 fps with shadows on.">
+<meta property="og:image" content="https://mendeldebrabandere.github.io/assets/img/crowd-heatmap.webp">
+<meta name="theme-color" content="#111316">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="bar">
+  <span class="path"><a href="../">mendel.debrabandere</a> / <a href="../">portfolio</a> / <b>software-raytracer</b></span>
+  <nav>
+    <a href="../#projects">Projects</a>
+    <a href="../#experience">Experience</a>
+    <a href="../#about">About</a>
+    <a href="../images/Resume.pdf">CV.pdf</a>
+    <a href="https://github.com/MendelDebrabandere">GitHub</a>
+  </nav>
+</header>
+<div class="wrap">
+  <aside class="side">
+    <div class="panel">
+      <div class="me">
+        <img src="../assets/img/pfp.webp" alt="Mendel Debrabandere">
+        <div><b>Mendel Debrabandere</b><span>Bruges, Belgium</span></div>
+      </div>
+      <div class="links">
+        <a href="https://github.com/MendelDebrabandere">GitHub</a>
+        <a href="https://www.linkedin.com/in/mendel-debrabandere-b03214286/">LinkedIn</a>
+        <a href="mailto:mendel.debrabandere@hotmail.com">Email</a>
+        <a href="../images/Resume.pdf">CV.pdf</a>
+      </div>
+    </div>
+    <nav class="panel" aria-label="Projects">
+      <div class="ph">Outliner <span>6</span></div>
+      <ul class="out">
+      <li><a href="../projects/crowd-pathfinding.html">Crowd Pathfinding <small>C++</small></a></li>
+      <li><a href="../projects/arche.html">Arche <small>C++</small></a></li>
+      <li><a href="../projects/portal-remake.html">Portal remake <small>DX11</small></a></li>
+      <li><a href="../projects/dreambots.html">DreamBOTS <small>UE5</small></a></li>
+      <li><a href="../projects/neanderbrawlers.html">NeanderBrawlers <small>UE5</small></a></li>
+      <li><a href="../projects/software-raytracer.html" class="on">Software ray tracer <small>C++</small></a></li>
+      </ul>
+    </nav>
+    <div class="panel">
+      <div class="ph">Skills</div>
+      <ul class="out">
+        <li><span>C++ <small>main</small></span></li>
+        <li><span>Unreal Engine 5 <small>C++</small></span></li>
+        <li><span>Graphics <small>DX11, ray tracing</small></span></li>
+        <li><span>Algorithms <small>nav, AI</small></span></li>
+        <li><span>C · Java · Python · Bash</span></li>
+        <li><span>Git · Perforce · CMake</span></li>
+      </ul>
+    </div>
+  </aside>
+  <main class="main">
+    <section class="panel">
+      <div class="ph">Viewport <span>Software ray tracer</span></div>
+      <div class="hero-media"><img src="../assets/img/raytracer.webp" alt="Spheres and planes lit by the ray tracer"></div>
+    </section>
+
+    <div class="split">
+      <section class="panel">
+        <div class="ph">Overview</div>
+        <div class="pb prose">
+        <h1 style="font-size:34px;line-height:1.1;margin-bottom:14px">Software ray tracer</h1>
+        <p>A ray tracer that runs fully on the CPU. Every frame, a ray is cast for every pixel and tested against the scene&#x27;s triangles, spheres and planes. On a hit, the lighting is built from observed area, radiance, a BRDF and a shadow ray.</p>
+        <p>The first version ran at under 10 fps. Spreading the work over threads brought it to about 82 fps on my PC with combined lighting and shadows on.</p>
+        <h2>What I built</h2>
+        <ul class="bul">
+          <li>Ray–triangle, ray–sphere and ray–plane intersection</li>
+          <li>Observed area, radiance and BRDF lighting, viewable one by one</li>
+          <li>Hard shadows</li>
+          <li>Multithreaded rendering</li>
+          <li>Free-flying camera and a built-in fps benchmark</li>
+        </ul>
+        </div>
+      </section>
+      <aside class="panel">
+        <div class="ph">Details</div>
+        <div class="pb" style="display:flex;flex-direction:column;gap:18px">
+          <dl class="prop"><dt>Type</dt><dd>Course project, solo</dd><dt>Tech</dt><dd>C++, multithreading</dd><dt>Speed</dt><dd>~82 fps with shadows</dd></dl>
+          <div class="btns" style="flex-direction:column">
+          <a class="btn p" href="https://github.com/MendelDebrabandere/SoftwareRayTracer">Source on GitHub</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+  </main>
+</div>
+<footer>© 2026 Mendel Debrabandere · Built by hand, hosted on GitHub Pages</footer>
+<script>
+  // Respect reduced motion: stop autoplaying clips.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches)
+    document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+</script>
+</body>
+</html>

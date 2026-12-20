@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal remake · Mendel Debrabandere</title>
+<meta name="description" content="The portal mechanic rebuilt from scratch: rendering through portals, physics and the maths behind it. Plus a deferred renderer.">
+<meta property="og:title" content="Portal remake · Mendel Debrabandere">
+<meta property="og:description" content="The portal mechanic rebuilt from scratch: rendering through portals, physics and the maths behind it. Plus a deferred renderer.">
+<meta property="og:image" content="https://mendeldebrabandere.github.io/assets/img/crowd-heatmap.webp">
+<meta name="theme-color" content="#111316">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="bar">
+  <span class="path"><a href="../">mendel.debrabandere</a> / <a href="../">portfolio</a> / <b>portal-remake</b></span>
+  <nav>
+    <a href="../#projects">Projects</a>
+    <a href="../#experience">Experience</a>
+    <a href="../#about">About</a>
+    <a href="../images/Resume.pdf">CV.pdf</a>
+    <a href="https://github.com/MendelDebrabandere">GitHub</a>
+  </nav>
+</header>
+<div class="wrap">
+  <aside class="side">
+    <div class="panel">
+      <div class="me">
+        <img src="../assets/img/pfp.webp" alt="Mendel Debrabandere">
+        <div><b>Mendel Debrabandere</b><span>Bruges, Belgium</span></div>
+      </div>
+      <div class="links">
+        <a href="https://github.com/MendelDebrabandere">GitHub</a>
+        <a href="https://www.linkedin.com/in/mendel-debrabandere-b03214286/">LinkedIn</a>
+        <a href="mailto:mendel.debrabandere@hotmail.com">Email</a>
+        <a href="../images/Resume.pdf">CV.pdf</a>
+      </div>
+    </div>
+    <nav class="panel" aria-label="Projects">
+      <div class="ph">Outliner <span>6</span></div>
+      <ul class="out">
+      <li><a href="../projects/crowd-pathfinding.html">Crowd Pathfinding <small>C++</small></a></li>
+      <li><a href="../projects/arche.html">Arche <small>C++</small></a></li>
+      <li><a href="../projects/portal-remake.html" class="on">Portal remake <small>DX11</small></a></li>
+      <li><a href="../projects/dreambots.html">DreamBOTS <small>UE5</small></a></li>
+      <li><a href="../projects/neanderbrawlers.html">NeanderBrawlers <small>UE5</small></a></li>
+      <li><a href="../projects/software-raytracer.html">Software ray tracer <small>C++</small></a></li>
+      </ul>
+    </nav>
+    <div class="panel">
+      <div class="ph">Skills</div>
+      <ul class="out">
+        <li><span>C++ <small>main</small></span></li>
+        <li><span>Unreal Engine 5 <small>C++</small></span></li>
+        <li><span>Graphics <small>DX11, ray tracing</small></span></li>
+        <li><span>Algorithms <small>nav, AI</small></span></li>
+        <li><span>C · Java · Python · Bash</span></li>
+        <li><span>Git · Perforce · CMake</span></li>
+      </ul>
+    </div>
+  </aside>
+  <main class="main">
+    <section class="panel">
+      <div class="ph">Viewport <span>Portal remake</span></div>
+      <div class="hero-media"><img src="../assets/img/portal.webp" alt="Looking through a portal in the remake"></div>
+    </section>
+
+    <div class="split">
+      <section class="panel">
+        <div class="ph">Overview</div>
+        <div class="pb prose">
+        <h1 style="font-size:34px;line-height:1.1;margin-bottom:14px">Portal remake</h1>
+        <p>A remake of the core mechanic of Valve&#x27;s Portal, made for the Graphics Programming 2 course at DAE. I recreated the portals themselves and built a small level to show them off. I really enjoyed this one: it touches rendering, physics and a lot of maths.</p>
+        <p>The same solution holds a deferred renderer: geometry is first written to a set of buffers, and lighting is added afterwards, which keeps scenes with many lights cheap and makes volumetric lighting possible.</p>
+        <h2>What I built</h2>
+        <ul class="bul">
+          <li>Rendering the scene through a portal from the linked portal&#x27;s point of view</li>
+          <li>The physics and maths of passing through a portal</li>
+          <li>A small test level built around the mechanic</li>
+          <li>Deferred rendering pipeline with a G-buffer and a separate lighting pass</li>
+        </ul>
+        </div>
+      </section>
+      <aside class="panel">
+        <div class="ph">Details</div>
+        <div class="pb" style="display:flex;flex-direction:column;gap:18px">
+          <dl class="prop"><dt>Type</dt><dd>Course project, solo</dd><dt>Tech</dt><dd>C++, DirectX 11</dd><dt>Engine</dt><dd>DAE Overlord framework</dd><dt>Course</dt><dd>Graphics Programming 2</dd></dl>
+          <div class="btns" style="flex-direction:column">
+          <a class="btn p" href="https://github.com/MendelDebrabandere/PortalRemake-DeferredRenderer">Source on GitHub</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="panel">
+      <div class="ph">Gallery <span>2</span></div>
+      <div class="gallery">
+        <figure><img src="../assets/img/portal.webp" alt="Portal remake" loading="lazy"><figcaption>Portal remake</figcaption></figure>
+        <figure><img src="../assets/img/deferred.webp" alt="Deferred renderer with many coloured lights" loading="lazy"><figcaption>Deferred renderer with many coloured lights</figcaption></figure>
+      </div>
+    </section>
+
+  </main>
+</div>
+<footer>© 2026 Mendel Debrabandere · Built by hand, hosted on GitHub Pages</footer>
+<script>
+  // Respect reduced motion: stop autoplaying clips.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches)
+    document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+</script>
+</body>
+</html>
