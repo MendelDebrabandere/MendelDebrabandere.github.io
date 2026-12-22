@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portal remake · Mendel Debrabandere</title>
-<meta name="description" content="The portal mechanic rebuilt from scratch: rendering through portals, physics and the maths behind it. Plus a deferred renderer.">
-<meta property="og:title" content="Portal remake · Mendel Debrabandere">
-<meta property="og:description" content="The portal mechanic rebuilt from scratch: rendering through portals, physics and the maths behind it. Plus a deferred renderer.">
-<meta property="og:image" content="https://mendeldebrabandere.github.io/assets/img/crowd-heatmap.webp">
+<title>Portal renderer · Mendel Debrabandere</title>
+<meta name="description" content="Portals you can look, walk and fall through, that let light through too. A deferred renderer in Vulkan and modern C++, without a game engine.">
+<meta property="og:title" content="Portal renderer · Mendel Debrabandere">
+<meta property="og:description" content="Portals you can look, walk and fall through, that let light through too. A deferred renderer in Vulkan and modern C++, without a game engine.">
+<meta property="og:image" content="https://mendeldebrabandere.github.io/assets/img/portal-card.webp">
 <meta name="theme-color" content="#111316">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,7 +46,7 @@
       <ul class="out">
       <li><a href="../projects/crowd-pathfinding.html">Crowd Pathfinding <small>C++</small></a></li>
       <li><a href="../projects/arche.html">Arche <small>C++</small></a></li>
-      <li><a href="../projects/portal-remake.html" class="on">Portal remake <small>DX11</small></a></li>
+      <li><a href="../projects/portal-remake.html" class="on">Portal renderer <small>Vulkan</small></a></li>
       <li><a href="../projects/dreambots.html">DreamBOTS <small>UE5</small></a></li>
       <li><a href="../projects/neanderbrawlers.html">NeanderBrawlers <small>UE5</small></a></li>
       <li><a href="../projects/software-raytracer.html">Software ray tracer <small>C++</small></a></li>
@@ -57,7 +57,7 @@
       <ul class="out">
         <li><span>C++ <small>main</small></span></li>
         <li><span>Unreal Engine 5 <small>C++</small></span></li>
-        <li><span>Graphics <small>DX11, ray tracing</small></span></li>
+        <li><span>Graphics <small>Vulkan, DX11</small></span></li>
         <li><span>Algorithms <small>nav, AI</small></span></li>
         <li><span>C · Java · Python · Bash</span></li>
         <li><span>Git · Perforce · CMake</span></li>
@@ -66,45 +66,68 @@
   </aside>
   <main class="main">
     <section class="panel">
-      <div class="ph">Viewport <span>Portal remake</span></div>
-      <div class="hero-media"><img src="../assets/img/portal.webp" alt="Looking through a portal in the remake"></div>
+      <div class="ph">Viewport <span>Portal renderer</span></div>
+      <div class="hero-media"><video src="../assets/media/portal-hero.mp4" poster="../assets/img/portal-hero-poster.webp" autoplay muted loop playsinline aria-label="Shooting two portals, walking onto a high ledge, dropping into a floor portal and falling forever between a floor and a ceiling portal"></video></div>
     </section>
 
     <div class="split">
       <section class="panel">
         <div class="ph">Overview</div>
         <div class="pb prose">
-        <h1 style="font-size:34px;line-height:1.1;margin-bottom:14px">Portal remake</h1>
-        <p>A remake of the core mechanic of Valve&#x27;s Portal, made for the Graphics Programming 2 course at DAE. I recreated the portals themselves and built a small level to show them off. I really enjoyed this one: it touches rendering, physics and a lot of maths.</p>
-        <p>The same solution holds a deferred renderer: geometry is first written to a set of buffers, and lighting is added afterwards, which keeps scenes with many lights cheap and makes volumetric lighting possible.</p>
+        <h1 style="font-size:34px;line-height:1.1;margin-bottom:14px">Portal renderer</h1>
+        <p>Portals you can look, walk and fall through, and that let light through too. Drawn by a small deferred renderer in Vulkan and modern C++, without a game engine.</p>
+        <p>The first version (2023) was a course project for Graphics Programming 2 at DAE, inside the course engine in Direct3D 11, with the portals and the deferred renderer as two separate demos. This is a standalone rewrite in Vulkan that joins them.</p>
         <h2>What I built</h2>
         <ul class="bul">
-          <li>Rendering the scene through a portal from the linked portal&#x27;s point of view</li>
-          <li>The physics and maths of passing through a portal</li>
-          <li>A small test level built around the mechanic</li>
-          <li>Deferred rendering pipeline with a G-buffer and a separate lighting pass</li>
+          <li>Portals inside portals, up to six deep, on walls, floors and ceilings</li>
+          <li>One matrix moves the camera, the player and their speed through a portal, so falling into a floor portal shoots you out of a wall</li>
+          <li>A tilted (oblique) near plane on the exit and a stencil buffer that counts how many portals deep each pixel looks</li>
+          <li>Deferred rendering with a G-buffer: 204 lights, 200 of them moving, each drawn as a cube around what it can reach</li>
+          <li>Shadow maps for the four big lamps, six per lamp</li>
+          <li>Light through portals: a copy of the lamp behind the exit, with its own shadow map that the portal exactly fills</li>
+          <li>FXAA anti-aliasing, and every in-between image viewable in the program on keys 1 to 7</li>
         </ul>
         </div>
       </section>
       <aside class="panel">
         <div class="ph">Details</div>
         <div class="pb" style="display:flex;flex-direction:column;gap:18px">
-          <dl class="prop"><dt>Type</dt><dd>Course project, solo</dd><dt>Tech</dt><dd>C++, DirectX 11</dd><dt>Engine</dt><dd>DAE Overlord framework</dd><dt>Course</dt><dd>Graphics Programming 2</dd></dl>
+          <dl class="prop"><dt>Type</dt><dd>Personal project</dd><dt>Tech</dt><dd>C++20, Vulkan 1.3, CMake</dd><dt>Renderer</dt><dd>Deferred, 204 lights</dd><dt>Origin</dt><dd>DAE Graphics Programming 2</dd></dl>
           <div class="btns" style="flex-direction:column">
-          <a class="btn p" href="https://github.com/MendelDebrabandere/PortalRemake-DeferredRenderer">Source on GitHub</a>
+          <a class="btn p" href="https://github.com/MendelDebrabandere/PortalRemake-DeferredRenderer">Source and full write-up on GitHub</a>
+          <a class="btn" href="https://github.com/MendelDebrabandere/PortalRemake-DeferredRenderer/tree/v1.1">Original 2023 version</a>
           </div>
         </div>
       </aside>
     </div>
 
     <section class="panel">
-      <div class="ph">Gallery <span>2</span></div>
-      <div class="gallery">
-        <figure><img src="../assets/img/portal.webp" alt="Portal remake" loading="lazy"><figcaption>Portal remake</figcaption></figure>
-        <figure><img src="../assets/img/deferred.webp" alt="Deferred renderer with many coloured lights" loading="lazy"><figcaption>Deferred renderer with many coloured lights</figcaption></figure>
+      <div class="ph">Light through a portal <span>Before / after</span></div>
+      <div class="gallery wide">
+        <figure><img src="../assets/img/portal-light-off.webp" alt="A portal with no light coming through it" loading="lazy"><figcaption>Without light through the portal</figcaption></figure>
+        <figure><img src="../assets/img/portal-light-on.webp" alt="The same portal lighting the floor red from a lamp at the other side" loading="lazy"><figcaption>With it: the lamp at the other portal lights this room</figcaption></figure>
       </div>
     </section>
 
+    <section class="panel">
+      <div class="ph">How a frame is drawn</div>
+      <div class="figs">
+        <figure><img src="../assets/img/portal-fig-overview.webp" alt="Shadow maps, the G-buffer, the light and the final image" loading="lazy"><figcaption>Shadow maps, then the G-buffer (colour, normals, depth), then the light, then the final image.</figcaption></figure>
+        <figure><img src="../assets/img/portal-fig-camera.webp" alt="Seen from above: a second camera behind the exit films what you see in the entrance" loading="lazy"><figcaption>What you see in a portal is the same room, filmed by a second camera behind the exit.</figcaption></figure>
+        <figure><img src="../assets/img/portal-fig-steps.webp" alt="Marking the portal pixels, drawing the room in them, repeating six deep" loading="lazy"><figcaption>The stencil buffer marks the pixels inside the oval; the room is drawn again there, up to six portals deep.</figcaption></figure>
+        <figure><img src="../assets/img/portal-fig-light.webp" alt="A copy of the lamp behind the exit shines through the opening" loading="lazy"><figcaption>Light through a portal: a copy of the lamp behind the exit, only allowed to shine through the opening. Light goes through one portal, not two in a row.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="ph">Gallery <span>4</span></div>
+      <div class="gallery wide">
+        <figure><img src="../assets/img/portal-recursion.webp" alt="Portals inside portals" loading="lazy"><figcaption>Portals inside portals</figcaption></figure>
+        <figure><img src="../assets/img/portal-lights.webp" alt="The room with 204 lights" loading="lazy"><figcaption>204 lights, 200 of them moving</figcaption></figure>
+        <figure><img src="../assets/img/portal-shadows.webp" alt="A pillar casting a shadow from a lamp" loading="lazy"><figcaption>Shadows from the four big lamps</figcaption></figure>
+        <figure><img src="../assets/img/portal-views.webp" alt="The legend of debug views on screen" loading="lazy"><figcaption>Every step is viewable in the program</figcaption></figure>
+      </div>
+    </section>
   </main>
 </div>
 <footer>© 2026 Mendel Debrabandere · Built by hand, hosted on GitHub Pages</footer>

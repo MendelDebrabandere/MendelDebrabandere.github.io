@@ -184,3 +184,10 @@ footer { max-width: 1320px; margin: 0 auto; padding: 0 28px 32px; font: 12px var
 }
 
 .label { font: 600 11px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); margin: 8px 2px -8px; }
+
+.gallery.wide { grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); }
+.gallery.wide img { aspect-ratio: 16/9; object-fit: cover; }
+.figs figure { margin: 0; border-bottom: 1px solid var(--line); }
+.figs figure:last-child { border-bottom: 0; }
+.figs img { width: 100%; height: auto; background: var(--viewport); }
+.figs figcaption { padding: 10px 14px; font-size: 14px; color: var(--soft); }
